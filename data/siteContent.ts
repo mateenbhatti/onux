@@ -45,7 +45,7 @@ export const about = {
   lead: 'Kamran Rice Mill is one of the largest and most reputable rice processing mills in Arifwala, Punjab.',
   paragraphs: [
     'Since its establishment in 1999, the mill has grown into a fully integrated rice processing facility operating on 30+ acres of land, equipped with advanced technology and high-capacity storage and production systems.',
-    'With a commitment to quality, innovation and excellence, Kamran Rice Mill has become Arifwala’s top rice mill in production, storage and operational scale — delivering authentic basmati and long-grain rice to domestic and export markets.',
+    'With a commitment to quality, innovation and excellence, Kamran Rice Mill has become one of Pakistan’s top rice mills in production, storage and operational scale — delivering authentic basmati and long-grain rice to domestic and export markets.',
   ],
 } as const;
 
@@ -194,6 +194,8 @@ export const contact = {
   email: 'info@kamranricemill.com',
   website: 'kamranricemill.com',
   country: 'Pakistan',
+  // Google Maps location (address query — no API key needed for the embed).
+  mapQuery: 'Kamran Rice Mill, Burewala Road, Arifwala 57450, Punjab, Pakistan',
   phones: ['+92 (339) 7540001', '+92 (457) 540001'],
   offices: [
     {

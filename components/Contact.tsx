@@ -91,6 +91,37 @@ export default function Contact() {
             </a>
           </div>
         </div>
+
+        {/* Google Maps location */}
+        <Reveal className="mt-16">
+          <div className="overflow-hidden rounded-2xl border border-line bg-white">
+            <iframe
+              title="Kamran Rice Mill location on Google Maps"
+              src={`https://maps.google.com/maps?q=${encodeURIComponent(
+                contact.mapQuery,
+              )}&z=14&output=embed`}
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              className="block h-[320px] w-full border-0 sm:h-[380px]"
+              allowFullScreen
+            />
+          </div>
+          <div className="mt-4 flex items-center justify-between gap-4">
+            <p className="text-[13px] text-charcoal-soft">
+              {contact.offices[0].address}
+            </p>
+            <a
+              href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
+                contact.mapQuery,
+              )}`}
+              target="_blank"
+              rel="noreferrer"
+              className="shrink-0 whitespace-nowrap text-[13px] font-semibold tracking-wide text-rice-green underline-offset-4 hover:underline"
+            >
+              View on Google Maps →
+            </a>
+          </div>
+        </Reveal>
       </div>
     </section>
   );
