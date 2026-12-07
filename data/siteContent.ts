@@ -54,6 +54,9 @@ export const binSultan = {
   eyebrow: 'Our Brand',
   name: 'Bin Sultan Rice',
   tagline: 'Pakistan’s Finest. The World’s Choice.',
+  image: '/products/bin-sultan-1121-sella.webp',
+  imageAlt: 'Bin Sultan 1121 Sella Rice pack — a product by Kamran Rice Mill',
+  imageCaption: 'Bin Sultan — 1121 Sella Rice',
   lead: 'Bin Sultan Rice was built with one clear mission: to set the gold standard for Pakistani rice and become a global favorite.',
   paragraphs: [
     'We’re obsessed with quality. Every grain is delivered with consistency and a promise — 100% customer satisfaction, every single time.',

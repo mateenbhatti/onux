@@ -1,11 +1,13 @@
-import { binSultan } from '@/data/siteContent';
+import Image from 'next/image';
+import { binSultan, asset } from '@/data/siteContent';
 import Reveal from './ui/Reveal';
 
 export default function BinSultan() {
   return (
     <section id="bin-sultan" className="scroll-mt-24 bg-charcoal py-28 text-white sm:py-36">
       <div className="mx-auto max-w-edge px-5 sm:px-8">
-        <div className="grid gap-14 lg:grid-cols-12">
+        <div className="grid items-center gap-14 lg:grid-cols-12">
+          {/* Brand copy */}
           <div className="lg:col-span-6">
             <Reveal>
               <p className="text-[11px] font-semibold uppercase tracking-ultra text-gold">
@@ -44,23 +46,41 @@ export default function BinSultan() {
             </Reveal>
           </div>
 
-          <div className="lg:col-span-5 lg:col-start-8 lg:self-center">
-            <div className="grid gap-px overflow-hidden rounded-2xl border border-white/10 bg-white/10 sm:grid-cols-2">
-              {binSultan.points.map((point, i) => (
-                <Reveal key={point.title} delay={i * 0.06} className="bg-charcoal p-8">
-                  <span className="font-serif text-lg text-gold tabular-nums">
-                    {String(i + 1).padStart(2, '0')}
-                  </span>
-                  <h3 className="mt-4 font-display text-lg font-semibold tracking-tight text-white">
-                    {point.title}
-                  </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-white/55">
-                    {point.body}
-                  </p>
-                </Reveal>
-              ))}
-            </div>
+          {/* Product photo */}
+          <div className="lg:col-span-6">
+            <Reveal delay={0.1}>
+              <figure className="relative mx-auto max-w-md overflow-hidden rounded-3xl border border-white/10 bg-white/5 shadow-2xl">
+                <Image
+                  src={asset(binSultan.image)}
+                  alt={binSultan.imageAlt}
+                  width={1024}
+                  height={1536}
+                  className="h-auto w-full"
+                  sizes="(max-width: 1024px) 90vw, 40vw"
+                />
+                <figcaption className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/55 to-transparent px-6 pb-5 pt-16 text-[11px] font-semibold uppercase tracking-ultra text-white/90">
+                  {binSultan.imageCaption}
+                </figcaption>
+              </figure>
+            </Reveal>
           </div>
+        </div>
+
+        {/* Brand pillars */}
+        <div className="mt-16 grid gap-px overflow-hidden rounded-2xl border border-white/10 bg-white/10 sm:grid-cols-2 lg:grid-cols-4">
+          {binSultan.points.map((point, i) => (
+            <Reveal key={point.title} delay={i * 0.06} className="bg-charcoal p-8">
+              <span className="font-serif text-lg text-gold tabular-nums">
+                {String(i + 1).padStart(2, '0')}
+              </span>
+              <h3 className="mt-4 font-display text-lg font-semibold tracking-tight text-white">
+                {point.title}
+              </h3>
+              <p className="mt-2 text-sm leading-relaxed text-white/55">
+                {point.body}
+              </p>
+            </Reveal>
+          ))}
         </div>
       </div>
     </section>
