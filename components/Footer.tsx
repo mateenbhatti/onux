@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import { nav, site, footer, contact, asset } from '@/data/siteContent';
+import { nav, site, footer, contact, binSultan, asset } from '@/data/siteContent';
 
 export default function Footer() {
   const year = new Date().getFullYear();
@@ -20,6 +20,17 @@ export default function Footer() {
             </p>
             <p className="mt-6 text-[11px] font-semibold uppercase tracking-ultra text-gold-deep">
               {site.tagline}
+            </p>
+            <p className="mt-6 text-sm text-charcoal-soft">
+              Our retail brand:{' '}
+              <a
+                href={binSultan.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold text-charcoal underline-offset-4 transition-colors hover:text-rice-green hover:underline"
+              >
+                Bin Sultan Rice ↗
+              </a>
             </p>
           </div>
 

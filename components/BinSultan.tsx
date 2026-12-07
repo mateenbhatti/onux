@@ -13,9 +13,16 @@ export default function BinSultan() {
               <p className="text-[11px] font-semibold uppercase tracking-ultra text-gold">
                 {binSultan.eyebrow}
               </p>
-              <h2 className="mt-6 font-display text-5xl font-semibold leading-[0.98] tracking-tightest text-white sm:text-6xl">
-                {binSultan.name}
-              </h2>
+              <a
+                href={binSultan.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group mt-6 inline-block"
+              >
+                <h2 className="font-display text-5xl font-semibold leading-[0.98] tracking-tightest text-white transition-colors group-hover:text-gold sm:text-6xl">
+                  {binSultan.name}
+                </h2>
+              </a>
               <p className="mt-6 font-serif text-2xl italic leading-snug text-gold sm:text-3xl">
                 {binSultan.tagline}
               </p>
@@ -37,31 +44,51 @@ export default function BinSultan() {
             </div>
 
             <Reveal delay={0.2}>
-              <a
-                href={binSultan.cta.href}
-                className="mt-10 inline-flex rounded-full bg-white px-6 py-3 text-[13px] font-semibold tracking-wide text-charcoal transition-colors hover:bg-gold"
-              >
-                {binSultan.cta.label}
-              </a>
+              <div className="mt-10 flex flex-wrap items-center gap-3">
+                <a
+                  href={binSultan.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 rounded-full bg-white px-6 py-3 text-[13px] font-semibold tracking-wide text-charcoal transition-colors hover:bg-gold"
+                >
+                  Visit Bin Sultan
+                  <span aria-hidden>↗</span>
+                </a>
+                <a
+                  href="#quote"
+                  className="inline-flex rounded-full border border-white/25 px-6 py-3 text-[13px] font-semibold tracking-wide text-white transition-colors hover:border-white/60"
+                >
+                  Request a Quote
+                </a>
+              </div>
             </Reveal>
           </div>
 
           {/* Product photo */}
           <div className="lg:col-span-6">
             <Reveal delay={0.1}>
-              <figure className="relative mx-auto max-w-md overflow-hidden rounded-3xl border border-white/10 bg-white/5 shadow-2xl">
-                <Image
-                  src={asset(binSultan.image)}
-                  alt={binSultan.imageAlt}
-                  width={1024}
-                  height={1536}
-                  className="h-auto w-full"
-                  sizes="(max-width: 1024px) 90vw, 40vw"
-                />
-                <figcaption className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/55 to-transparent px-6 pb-5 pt-16 text-[11px] font-semibold uppercase tracking-ultra text-white/90">
-                  {binSultan.imageCaption}
-                </figcaption>
-              </figure>
+              <a
+                href={binSultan.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit Bin Sultan Rice website"
+                className="group block"
+              >
+                <figure className="relative mx-auto max-w-md overflow-hidden rounded-3xl border border-white/10 bg-white/5 shadow-2xl transition-transform duration-500 ease-expo group-hover:-translate-y-1">
+                  <Image
+                    src={asset(binSultan.image)}
+                    alt={binSultan.imageAlt}
+                    width={1024}
+                    height={1536}
+                    className="h-auto w-full"
+                    sizes="(max-width: 1024px) 90vw, 40vw"
+                  />
+                  <figcaption className="pointer-events-none absolute inset-x-0 bottom-0 flex items-center justify-between bg-gradient-to-t from-black/55 to-transparent px-6 pb-5 pt-16 text-[11px] font-semibold uppercase tracking-ultra text-white/90">
+                    {binSultan.imageCaption}
+                    <span aria-hidden className="text-gold">↗</span>
+                  </figcaption>
+                </figure>
+              </a>
             </Reveal>
           </div>
         </div>

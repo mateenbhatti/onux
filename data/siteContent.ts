@@ -53,6 +53,7 @@ export const about = {
 export const binSultan = {
   eyebrow: 'Our Brand',
   name: 'Bin Sultan Rice',
+  url: 'https://binsultanrice.com/',
   tagline: 'Pakistan’s Finest. The World’s Choice.',
   image: '/products/bin-sultan-1121-sella.webp',
   imageAlt: 'Bin Sultan 1121 Sella Rice pack — a product by Kamran Rice Mill',
