@@ -1,0 +1,24 @@
+# Serve the static site's index.html as the default document for every folder.
+# This fixes "/" showing nothing while "/index.html" works on Apache/Hostinger.
+DirectoryIndex index.html index.htm
+
+# Make sure .html is served as HTML
+<IfModule mod_mime.c>
+  AddType text/html .html
+  AddType video/mp4 .mp4
+  AddType video/webm .webm
+  AddType image/webp .webp
+</IfModule>
+
+# Long-cache immutable static assets (safe: filenames are content-hashed)
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+  ExpiresByType video/mp4 "access plus 1 year"
+  ExpiresByType video/webm "access plus 1 year"
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 year"
+</IfModule>
