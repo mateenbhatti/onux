@@ -1,0 +1,16 @@
+{
+  "note": "Dashboard server (websoldeveloper.com) was down from 9 Dec 2026 (serves a parked-domain page). Entries below were NOT saved to the dashboard. Replay in order when it is back.",
+  "created": "2026-12-09",
+  "parcels": [
+    {"c":"Leopards","cn":"LE0064604166","name":"Ahmad Khalid","city":"Faisalabad","d":"2026-12-08","cod":38000,"st":"Consignment Booked","o":"#1444","shopify_fulfilled":true,"product":"Speed-X SP-CM810 cash counting machine","receipt":"1741-80621-124"}
+  ],
+  "balance_entries": [
+    {"d":"2026-12-08","t":"out","c":"Courier charges","n":"Leopards receipt 1741-80621-124, 1 parcel (CN LE0064604166), gross incl. tax","a":960}
+  ],
+  "leopards_payments": [],
+  "returns_to_scan": [],
+  "other_notes": [
+    "SP-CM810 purchase cost still unknown (needed for profit).",
+    "Orders waiting to be booked as of 9 Dec: #1425, #1442, #1443, #1445, #1446, #1447, #1448, #1449, #1450, #1451, #1452, #1453"
+  ]
+}
