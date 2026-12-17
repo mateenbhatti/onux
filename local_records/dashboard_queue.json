@@ -2,15 +2,132 @@
   "note": "Dashboard server (websoldeveloper.com) was down from 9 Dec 2026 (serves a parked-domain page). Entries below were NOT saved to the dashboard. Replay in order when it is back.",
   "created": "2026-12-09",
   "parcels": [
-    {"c":"Leopards","cn":"LE0064604166","name":"Ahmad Khalid","city":"Faisalabad","d":"2026-12-08","cod":38000,"st":"Consignment Booked","o":"#1444","shopify_fulfilled":true,"product":"Speed-X SP-CM810 cash counting machine","receipt":"1741-80621-124"}
+    {
+      "c": "Leopards",
+      "cn": "LE0064604166",
+      "name": "Ahmad Khalid",
+      "city": "Faisalabad",
+      "d": "2026-12-08",
+      "cod": 38000,
+      "st": "Consignment Booked",
+      "o": "#1444",
+      "shopify_fulfilled": true,
+      "product": "Speed-X SP-CM810 cash counting machine",
+      "receipt": "1741-80621-124"
+    },
+    {
+      "c": "Leopards",
+      "cn": "LE0062044217",
+      "name": "Azeem Waqas (rolls)",
+      "city": "Gujrat",
+      "d": "2026-12-15",
+      "cod": 1250,
+      "st": "Consignment Booked",
+      "o": "#1482",
+      "shopify_fulfilled": true,
+      "receipt": "1741-80621-139"
+    },
+    {
+      "c": "Leopards",
+      "cn": "LE0062044218",
+      "name": "Gunesh Das",
+      "city": "Umerkot",
+      "d": "2026-12-15",
+      "cod": 12700,
+      "st": "Consignment Booked",
+      "o": "#1480",
+      "shopify_fulfilled": true,
+      "receipt": "1741-80621-139"
+    },
+    {
+      "c": "Leopards",
+      "cn": "LE0062044219",
+      "name": "Usama Raza",
+      "city": "Sheikhupura",
+      "d": "2026-12-15",
+      "cod": 12700,
+      "st": "Consignment Booked",
+      "o": "#1481",
+      "shopify_fulfilled": true,
+      "receipt": "1741-80621-139"
+    },
+    {
+      "c": "Leopards",
+      "cn": "LE0062044220",
+      "name": "Azeem Waqas (printer)",
+      "city": "Gujrat",
+      "d": "2026-12-15",
+      "cod": 12700,
+      "st": "Consignment Booked",
+      "o": "#1482",
+      "shopify_fulfilled": true,
+      "receipt": "1741-80621-139"
+    },
+    {
+      "c": "Leopards",
+      "cn": "LE0062044221",
+      "name": "Usama Raza (rolls)",
+      "city": "Sheikhupura",
+      "d": "2026-12-15",
+      "cod": 1250,
+      "st": "Consignment Booked",
+      "o": "#1481",
+      "shopify_fulfilled": true,
+      "receipt": "1741-80621-139"
+    },
+    {
+      "c": "Leopards",
+      "cn": "LE0062044224",
+      "name": "Sheikh Abdul Qayyum",
+      "city": "Hafizabad",
+      "d": "2026-12-17",
+      "cod": 12700,
+      "st": "Consignment Booked",
+      "o": "#1486",
+      "shopify_fulfilled": true,
+      "receipt": "1741-80621-143"
+    },
+    {
+      "c": "Leopards",
+      "cn": "LE0062044225",
+      "name": "Nawaz",
+      "city": "Battagram",
+      "d": "2026-12-17",
+      "cod": 12700,
+      "st": "Consignment Booked",
+      "o": "",
+      "shopify_fulfilled": false,
+      "receipt": "1741-80621-143",
+      "hold_reason": "COD 12,700 matches neither #1483 (550) nor #1484 (13,250); not fulfilled"
+    }
   ],
   "balance_entries": [
-    {"d":"2026-12-08","t":"out","c":"Courier charges","n":"Leopards receipt 1741-80621-124, 1 parcel (CN LE0064604166), gross incl. tax","a":960}
+    {
+      "d": "2026-12-08",
+      "t": "out",
+      "c": "Courier charges",
+      "n": "Leopards receipt 1741-80621-124, 1 parcel (CN LE0064604166), gross incl. tax",
+      "a": 960
+    },
+    {
+      "d": "2026-12-15",
+      "t": "out",
+      "c": "Courier charges",
+      "n": "Leopards receipt 1741-80621-139, 5 parcels (CN LE0062044217-221), gross incl. tax",
+      "a": 1441
+    },
+    {
+      "d": "2026-12-17",
+      "t": "out",
+      "c": "Courier charges",
+      "n": "Leopards receipt 1741-80621-143, 2 parcels (CN LE0062044224-225), gross incl. tax",
+      "a": 665
+    }
   ],
   "leopards_payments": [],
   "returns_to_scan": [],
   "other_notes": [
     "SP-CM810 purchase cost still unknown (needed for profit).",
-    "Orders waiting to be booked as of 9 Dec: #1425, #1442, #1443, #1445, #1446, #1447, #1448, #1449, #1450, #1451, #1452, #1453"
+    "Unbooked/unmatched as of 17 Dec: #1425, #1442, #1456, #1459, #1461, #1468, #1469, #1473, #1475, #1483/#1484 (Nawaz, see held parcel), #1487, #1488, #1489, #1490"
   ]
 }
