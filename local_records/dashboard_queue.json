@@ -99,6 +99,66 @@
       "shopify_fulfilled": true,
       "receipt": "1741-80621-143",
       "note": "Order edited to printer only; Shopify total Rs 12,900 vs parcel COD Rs 12,700 (Rs 200 difference)"
+    },
+    {
+      "c": "Leopards",
+      "cn": "LE0062044228",
+      "name": "Imran Khan",
+      "city": "Kohat",
+      "d": "2026-12-18",
+      "cod": 12700,
+      "st": "Consignment Booked",
+      "o": "#1492",
+      "shopify_fulfilled": true,
+      "receipt": "1741-80621-145"
+    },
+    {
+      "c": "Leopards",
+      "cn": "LE0062044229",
+      "name": "Shahid Salam",
+      "city": "Attock",
+      "d": "2026-12-18",
+      "cod": 13250,
+      "st": "Consignment Booked",
+      "o": "#1488",
+      "shopify_fulfilled": true,
+      "receipt": "1741-80621-145"
+    },
+    {
+      "c": "Leopards",
+      "cn": "LE0062044230",
+      "name": "Syed Sohail Bukhari",
+      "city": "Kotli AJK",
+      "d": "2026-12-18",
+      "cod": 12700,
+      "st": "Consignment Booked",
+      "o": "#1487",
+      "shopify_fulfilled": true,
+      "receipt": "1741-80621-145"
+    },
+    {
+      "c": "Leopards",
+      "cn": "LE0062044231",
+      "name": "Syed Sohail Bukhari (rolls)",
+      "city": "Kotli AJK",
+      "d": "2026-12-18",
+      "cod": 1250,
+      "st": "Consignment Booked",
+      "o": "#1487",
+      "shopify_fulfilled": true,
+      "receipt": "1741-80621-145"
+    },
+    {
+      "c": "Leopards",
+      "cn": "LE0062044232",
+      "name": "Imran Khan (rolls)",
+      "city": "Kohat",
+      "d": "2026-12-18",
+      "cod": 1250,
+      "st": "Consignment Booked",
+      "o": "#1492",
+      "shopify_fulfilled": true,
+      "receipt": "1741-80621-145"
     }
   ],
   "balance_entries": [
@@ -122,12 +182,19 @@
       "c": "Courier charges",
       "n": "Leopards receipt 1741-80621-143, 2 parcels (CN LE0062044224-225), gross incl. tax",
       "a": 665
+    },
+    {
+      "d": "2026-12-18",
+      "t": "out",
+      "c": "Courier charges",
+      "n": "Leopards receipt 1741-80621-145, 5 parcels (CN LE0062044228-232), gross incl. tax",
+      "a": 1497
     }
   ],
   "leopards_payments": [],
   "returns_to_scan": [],
   "other_notes": [
     "SP-CM810 purchase cost still unknown (needed for profit).",
-    "Unbooked/unmatched as of 17 Dec: #1425, #1442, #1456, #1459, #1461, #1468, #1469, #1473, #1475, #1483 (Nawaz roll, Rs 550), #1487, #1488, #1489, #1490"
+    "Unbooked as of 19 Dec: #1425, #1442, #1456, #1459, #1461, #1468, #1469, #1473, #1475, #1483 (Nawaz roll), #1489, #1490, #1491, #1493"
   ]
 }
